@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ui.Fragment.RecordingAddFragment"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#E8F5FA"
+        android:gravity="center"
+        android:clickable="true"
+        android:focusable="true" >
+
+        <TextView
+            android:id="@+id/recording_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="버튼을 누르시면 녹음이 시작됩니다."
+            android:textAlignment="center"
+            android:textSize="20dp"
+            android:layout_marginBottom="20dp">
+
+        </TextView>
+
+        <ImageButton
+            android:id="@+id/recording_add_btn"
+            android:layout_width="350dp"
+            android:layout_height="350dp"
+            android:background="@drawable/circle_button"
+            android:src="@drawable/recording_icon"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:padding="50dp"
+            app:tint="@color/white">
+        </ImageButton>
+
+    </LinearLayout>
+</FrameLayout>

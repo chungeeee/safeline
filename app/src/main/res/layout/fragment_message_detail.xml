@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ui.Fragment.MessageDetailFragment"
+    android:background="#E8F5FA">
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none"
+        android:nestedScrollingEnabled="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:orientation="horizontal"
+                android:padding="5dp"
+                >
+
+                <ImageView
+                    android:id="@+id/imageView3"
+                    android:layout_width="5dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:src="@drawable/msg_icon"
+                    android:adjustViewBounds="false"
+                    app:tint="#012840"/>
+
+                <TextView
+                    android:id="@+id/message_detail_ph"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_gravity="center_vertical"
+                    android:textAlignment="viewEnd"
+                    android:textSize="40dp"
+                    android:textColor="#012840"
+                    android:text="010-1234-1234"
+
+                    tools:ignore="RtlCompat"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="35dp"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:id="@+id/message_detail_message_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="20dp"
+                    android:layout_gravity="start"
+                    android:textAlignment="viewEnd"
+                    android:text="2024-01-17 10:17:34"
+                    android:textColor="#012840"
+                    tools:ignore="RtlCompat"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:id="@+id/message_detail_message_type"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="20dp"
+                    android:layout_marginRight="15dp"
+                    android:layout_gravity="end"
+                    android:textAlignment="viewEnd"
+                    android:text="SMS"
+                    tools:ignore="RtlCompat"/>
+
+                <TextView
+                    android:id="@+id/message_send_is_success"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="20dp"
+                    android:layout_gravity="end"
+                    android:textAlignment="viewEnd"
+                    android:text="수신"
+                    android:textColor="#82C1D6"
+                    tools:ignore="RtlCompat"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_margin="10dp"
+            android:elevation="8dp"
+            android:background="#FFFFFF">
+
+            <TextView
+                android:id="@+id/message_detail_message"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="20dp"
+                android:text="채권 추심에 관련된 내용입니다.채권 추심에 관련된 내용입니다.채권 추심에 관련된 내용입니다.채권 추심에 관련된 내용입니다.채권 추심에 관련된 내용입니다.채권 추심에 관련된 내용입니다.채권 추심에 관련된 내용입니다.채권 추심에 관련된 내용입니다.채권 추심에 관련된 내용입니다.채권 추심에 관련된 내용입니다.채권 추심에 관련된 내용입니다." />
+
+            <ImageButton
+                android:id="@+id/message_detail_share_btn"
+                android:layout_width="50dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                android:layout_margin="10dp"
+                android:layout_weight="1"
+                android:src="@drawable/share_icon"
+                android:adjustViewBounds="true"
+                android:scaleType="fitCenter"
+                android:padding="10sp"
+                android:background="@drawable/circle_button"
+                app:tint="@color/white"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_marginBottom="70dp">
+
+            <com.example.safeline.custom.CustomEditText
+                android:id="@+id/message_detail_memo"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_margin="10dp"
+                android:background="#FFFFFF"
+                android:gravity="start|top"
+                android:hint="메모를 입력하세요."
+                android:inputType="textMultiLine"
+                android:padding="15dp"
+                android:elevation="8dp"
+                android:overScrollMode="always"
+                android:scrollbarStyle="insideInset"
+                android:scrollbars="vertical|none"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="70dp"
+                android:layout_marginTop="10dp">
+
+                <Button
+                    android:id="@+id/image_btn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:layout_margin="10dp"
+                    android:text="이미지 보기"/>
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"/>
+
+                <Button
+                    android:id="@+id/message_detail_save_btn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="end"
+                    android:layout_margin="10dp"
+                    android:text="저장" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+    </ScrollView>
+
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="20dp"
+        tools:ignore="NotSibling" />
+</FrameLayout>

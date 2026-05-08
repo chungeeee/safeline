@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Cleartext (http://) is permitted only for the host below.
+  For local development the default is "localhost"; replace it with your
+  dev server hostname/IP locally. Do NOT commit a real internal address.
+  See .env.example (NETWORK_SECURITY_HOST) for the recommended pattern.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">localhost</domain>
+    </domain-config>
+</network-security-config>

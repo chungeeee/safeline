@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ui.Fragment.RecordingDetailFragment"
+    android:background="#E8F5FA">
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none"
+        android:nestedScrollingEnabled="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="10dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:orientation="horizontal"
+                    android:padding="5dp"
+                    android:layout_marginTop="10dp">
+
+                    <ImageView
+                        android:id="@+id/imageView3"
+                        android:layout_width="5dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:src="@drawable/recording_icon"
+                        android:adjustViewBounds="false"
+                        app:tint="#012840"/>
+
+                    <TextView
+                        android:id="@+id/recording_detail_file_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_gravity="center_vertical"
+                        android:textAlignment="viewEnd"
+                        android:textSize="20dp"
+                        android:textColor="#012840"
+                        android:text="SafeLine_20231219_114501.m4a"
+
+                        tools:ignore="RtlCompat"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="35dp"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+                    <View
+                        android:layout_width="5dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1">
+
+                    </View>
+                    <TextView
+                        android:id="@+id/recording_detail_record_time"
+                        android:layout_width="20dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textSize="20dp"
+                        android:layout_gravity="center_vertical"
+                        android:textAlignment="viewEnd"
+                        android:text="2024-01-17 10:17:34"
+                        android:textColor="#012840"
+                        tools:ignore="RtlCompat"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="35dp"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+                    <View
+                        android:layout_width="5dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1">
+
+                    </View>
+                    <TextView
+                        android:id="@+id/recording_detail_recording_time"
+                        android:layout_width="20dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textSize="20dp"
+                        android:layout_gravity="center_vertical"
+                        android:textAlignment="viewEnd"
+                        android:text="녹음시간 00:07:14"
+                        android:textColor="#012840"
+                        tools:ignore="RtlCompat"/>
+
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/test"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:elevation="8dp"
+                android:gravity="center"
+                android:background="@drawable/round_layout">
+
+
+                <android.widget.ImageButton
+                    android:id="@+id/recording_detail_start_btn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="49dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/start_icon"
+                    android:scaleType="fitCenter"
+                    android:adjustViewBounds="true"
+                    android:padding="10dp"
+                    android:background="@drawable/circle_button"
+                    android:backgroundTint="@color/white"
+                    android:tint="#012840"/>
+
+                <android.widget.ImageButton
+                    android:id="@+id/recording_detail_pause_btn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="49dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/pause_icon"
+                    android:scaleType="fitCenter"
+                    android:adjustViewBounds="true"
+                    android:padding="10dp"
+                    android:background="@drawable/circle_button"
+                    android:backgroundTint="@color/white"
+                    android:tint="#012840"/>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center_vertical">
+
+                    <SeekBar
+                        android:id="@+id/call_detail_recording_progress"
+                        android:layout_width="170dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:splitTrack="false"
+                        android:thumb="@android:color/transparent"
+                        android:progressDrawable="@drawable/seekbar_progress"/>
+
+                    <TextView
+                        android:id="@+id/recording_detail_play_time"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="15dp"
+                        android:textColor="@color/white"
+                        android:text="재생시간 00:00"/>
+
+                </LinearLayout>
+
+                <android.widget.ImageButton
+                    android:id="@+id/recording_detail_share_btn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="49dp"
+                    android:layout_gravity="center"
+                    android:layout_margin="10dp"
+                    android:src="@drawable/share_icon"
+                    android:scaleType="fitCenter"
+                    android:adjustViewBounds="true"
+                    android:padding="10dp"
+                    android:background="@drawable/circle_button"
+                    android:backgroundTint="@color/white"
+                    android:tint="#012840"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_margin="10dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:elevation="8dp"
+                android:background="@color/white">
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="10dp"
+                    android:textColor="#012840"
+                    android:text="계약번호 또는 상품명 | "
+                    android:textSize="17dp"/>
+
+                <EditText
+                    android:id="@+id/product_code"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    android:inputType="text"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:ems="10"
+                    android:textColor="#012840"
+                    android:gravity="start|top"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <EditText
+                    android:id="@+id/recording_detail_memo"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:layout_margin="10dp"
+
+                    android:layout_weight="1"
+                    android:background="#FFFFFF"
+                    android:ems="10"
+                    android:gravity="start|top"
+                    android:hint="메모를 입력하세요."
+                    android:inputType="textMultiLine"
+                    android:padding="15dp"
+                    android:elevation="8dp"
+                    android:scrollbars="vertical"/>
+                <Button
+                    android:id="@+id/recording_detail_save_btn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="end"
+                    android:layout_margin="10dp"
+                    android:layout_weight="1"
+                    android:text="저장"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+    </ScrollView>
+</FrameLayout>

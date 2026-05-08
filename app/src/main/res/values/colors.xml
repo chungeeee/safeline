@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="touch_overlay">#22000000</color>
+    <color name="message_received">#00B050</color>
+    <color name="message_sent">#D05050</color>
+    <color name="missed_call">#FF0000</color>
+    <color name="call_color">#006400</color>
+</resources>

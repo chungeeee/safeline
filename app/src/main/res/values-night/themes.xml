@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <!-- 다크모드 비활성화-->
+<!--    <style name="Base.Theme.SafeLine" parent="Theme.Material3.DayNight.NoActionBar">-->
+    <style name="Base.Theme.SafeLine" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+</resources>
